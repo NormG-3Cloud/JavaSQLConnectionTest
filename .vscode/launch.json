@@ -1,0 +1,23 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "env": {
+                "SQL_SERVER": "your_server_name.database.windows.net",
+                "DATABASE_NAME": "your_database_name",
+                "USERNAME": "your_username",
+                "PASSWORD": "your_password"
+            }
+        }
+    ],
+    "classpath": [
+        "${workspaceFolder}/lib/mssql-jdbc-13_4_0/mssql-jdbc-13.4.0.jre11.jar"
+    ]
+}
